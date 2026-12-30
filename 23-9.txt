@@ -1,0 +1,19 @@
+import java.io.File;
+class Dec4
+{
+public static void main(String args[])
+{
+try
+{
+File folder=new File("C:\\Users\\Student\\Documents\\venus-placement training");
+File[] files=folder.listFiles();
+for(File f:files)
+{
+if(f.isFile())
+System.out.println("File: " +f.getName());
+else if(f.isDirectory())
+System.out.println("Folder: "+f.getName());
+}
+}
+catch(Exception e) {}
+}}

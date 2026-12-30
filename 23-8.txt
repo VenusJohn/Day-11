@@ -1,0 +1,33 @@
+import java.io.*;
+import javax.swing.filechooser.FileSystemView;
+class Dec3
+{
+public static void main(String args[])
+{
+try
+{
+FileSystemView fsv=FileSystemView.getFileSystemView();
+File[] drives=File.listRoots();
+
+if(drives.length>0 && drives!=null)
+{
+  for(File drive : drives)
+{
+System.out.println("----------------");
+System.out.println("Driver Name:" +drive);
+System.out.println("Type of drive:" +fsv.getSystemTypeDescription(drive));
+System.out.println("Total Space :" + drive.getTotalSpace()/(1024*1024*1024) + "GB");
+
+System.out.println("Free Space :" + drive.getFreeSpace()/(1024*1024*1024) + "GB");
+System.out.println("Usable Space :" + drive.getUsableSpace()/(1024*1024*1024) + "GB");
+
+
+
+  }
+}
+}
+catch(Exception e){}
+}
+}
+
+

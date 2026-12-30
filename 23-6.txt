@@ -1,0 +1,24 @@
+import java.io.*;
+class Dec
+{
+public static void main(String args[])
+{
+File inFile=new File("Stu.txt");
+File outFile=new File("darshan.txt");
+try
+{
+FileReader ins=new FileReader(inFile);
+FileWriter outs=new FileWriter(outFile);
+int ch;
+while((ch=ins.read())!= -1)
+{
+outs.write((char)ch + "*");
+}
+ins.close();
+outs.close();
+}
+catch(Exception ex)
+{}
+System.out.println("Done");
+}
+}

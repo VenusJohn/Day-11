@@ -1,0 +1,11 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      String s="NGP1222";
+      if(s.matches("[a-zA-Z]+"))
+      System.out.println("Only Character");
+      else
+      System.out.println("invalid");
+    }
+}
